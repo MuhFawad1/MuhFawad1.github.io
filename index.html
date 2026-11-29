@@ -11,6 +11,8 @@
   <meta property="og:url" content="https://muhfawad1.github.io/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script src="vendor/d3.v7.min.js" defer></script>
+  <script src="platform-map.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -57,6 +59,20 @@
         <div class="stat"><strong>−30%</strong><span>Inference latency with vLLM, KServe and Triton</span></div>
         <div class="stat"><strong>−40% MTTR</strong><span>SLOs, error budgets and 50+ incident runbooks</span></div>
         <div class="stat"><strong>99.99%</strong><span>Uptime for 176 applications across cloud and on-prem</span></div>
+      </div>
+    </section>
+
+    <section id="map" class="alt">
+      <div class="wrap">
+        <h2>How the pieces fit</h2>
+        <p class="section-lede">The areas I work in, the tools behind them, and what each one delivered.
+          Hover or tap an area, or drag the nodes around.</p>
+        <div class="map-wrap">
+          <svg id="platform-map" role="img" aria-label="Interactive map linking my areas of work (LLMOps and AI agents, MLOps, FinOps, platform engineering, SRE, DevSecOps, multi-cloud) to the tools I use. The same information is listed under What I work with."></svg>
+          <aside id="map-panel" aria-live="polite">
+            <p class="map-hint">Hover or tap an area to see what it delivered.</p>
+          </aside>
+        </div>
       </div>
     </section>
 
