@@ -148,6 +148,15 @@
               signed image and checks that fallback works.</p>
             <p class="tags">Go · Helm · Prometheus · Claude · Azure OpenAI · vLLM</p>
           </a>
+          <a class="project" href="https://github.com/MuhFawad1/monitoring-observability-stack">
+            <h3>monitoring-observability-stack</h3>
+            <p>SLOs as code. YAML specs generate Prometheus recording rules, error-budget metrics,
+              multi-window, multi-burn-rate alerts (page and ticket) and Grafana dashboards. The
+              alerts are unit-tested with promtool, and CI runs them live against the llm-gateway
+              image. Running it caught a real bug: a missing error series read as "no data"
+              instead of zero.</p>
+            <p class="tags">Python · Prometheus · Alertmanager · Grafana · promtool</p>
+          </a>
         </div>
       </div>
     </section>
