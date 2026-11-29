@@ -132,6 +132,8 @@ h3 { font-size: 1.1rem; margin: 0 0 .5rem; }
 .certs dt { font-weight: 700; color: var(--navy); font-size: .9rem; margin-top: .75rem; }
 .certs dd { margin: .15rem 0 0; color: var(--muted); font-size: .95rem; }
 .nw { white-space: nowrap; }
+.cert-badges { display: flex; flex-wrap: wrap; gap: .6rem; margin: .25rem 0 .75rem; }
+.cert-badges img { width: 84px; height: 84px; object-fit: contain; }
 .cert-note { margin: -.25rem 0 .5rem; color: var(--teal); font-weight: 600; font-size: .95rem; }
 
 .contact p { font-size: 1.1rem; color: var(--muted); max-width: 40rem; }
