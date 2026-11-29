@@ -122,6 +122,10 @@ h3 { font-size: 1.1rem; margin: 0 0 .5rem; }
 .two { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
 .plain { list-style: none; padding: 0; margin: 0; color: var(--muted); }
 .plain li { padding: .3rem 0; }
+.certs { margin: 0; }
+.certs dt { font-weight: 700; color: var(--navy); font-size: .9rem; margin-top: .75rem; }
+.certs dd { margin: .15rem 0 0; color: var(--muted); font-size: .95rem; }
+.nw { white-space: nowrap; }
 .cert-note { margin: -.25rem 0 .5rem; color: var(--teal); font-weight: 600; font-size: .95rem; }
 
 .contact p { font-size: 1.1rem; color: var(--muted); max-width: 40rem; }
