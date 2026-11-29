@@ -90,7 +90,8 @@
                 error budgets and token spend are tracked per client with OpenTelemetry.</dd>
               <dt>Result</dt>
               <dd>Cost per request fell 45%. In earlier work, vLLM, KServe and Triton with canary
-                rollouts cut inference latency by 30%.</dd>
+                rollouts cut inference latency by 30%. I open-sourced the routing, fallback and
+                budget ideas as <a href="https://github.com/MuhFawad1/llm-gateway">llm-gateway</a>.</dd>
             </dl>
           </article>
 
@@ -137,6 +138,15 @@
               agent passes 9/9 scenarios, and a deliberately unsafe agent is blocked on 7/9,
               including all four critical safety checks.</p>
             <p class="tags">Python · Claude (API, Bedrock, Vertex AI) · Azure OpenAI · GitHub Actions</p>
+          </a>
+          <a class="project" href="https://github.com/MuhFawad1/llm-gateway">
+            <h3>llm-gateway</h3>
+            <p>An OpenAI-compatible LLM gateway in Go. One endpoint in front of Claude (Claude API,
+              Bedrock, Vertex AI), Azure OpenAI and vLLM, with cross-cloud fallback, circuit breakers,
+              per-team rate limits and token budgets, PII redaction before prompts leave the network,
+              and Prometheus cost metrics. One Helm chart deploys it to EKS, AKS or GKE. CI starts the
+              signed image and checks that fallback works.</p>
+            <p class="tags">Go · Helm · Prometheus · Claude · Azure OpenAI · vLLM</p>
           </a>
         </div>
       </div>
