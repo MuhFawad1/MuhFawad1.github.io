@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muhammad Fawad · Senior Cloud &amp; AI Engineer</title>
+  <meta name="description" content="Senior Cloud & AI Engineer with 11+ years building production ML, LLM and cloud platforms for banking and payments on GCP, AWS, Azure and on-premises.">
+  <meta property="og:title" content="Muhammad Fawad · Senior Cloud & AI Engineer">
+  <meta property="og:description" content="MLOps, LLMOps and AI agent platforms for regulated industries. Kubernetes, Terraform, GCP, AWS, Azure.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://muhfawad1.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#top">Muhammad Fawad</a>
+      <nav aria-label="Sections">
+        <a href="#work">Work</a>
+        <a href="#open-source">Open source</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap">
+        <p class="eyebrow">Senior Cloud &amp; AI Engineer · Brooklyn, NY</p>
+        <h1>I build the platforms that take ML models and AI agents to production in banking and payments.</h1>
+        <p class="lede">For 11+ years I have built cloud, DevOps and MLOps platforms on GCP, AWS, Azure
+          and on-premises, under SOX, GLBA, FFIEC, SOC&nbsp;2 and PCI&nbsp;DSS controls. Today that means
+          governed model releases, LLM serving on GPU Kubernetes, and AI agents that regulated
+          businesses can trust and audit.</p>
+        <p class="cta">
+          <a class="btn primary" href="https://www.linkedin.com/in/muhfawad1">LinkedIn</a>
+          <a class="btn" href="https://github.com/MuhFawad1">GitHub</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Results">
+      <div class="wrap grid stats-grid">
+        <div class="stat"><strong>Weeks → days</strong><span>Model release cycles for 10+ ML teams</span></div>
+        <div class="stat"><strong>~$2M / yr</strong><span>Cloud spend saved (35%) through FinOps and GPU right-sizing</span></div>
+        <div class="stat"><strong>−45%</strong><span>LLM cost per request with self-hosted vLLM and model routing</span></div>
+        <div class="stat"><strong>−30%</strong><span>Inference latency with vLLM, KServe and Triton</span></div>
+        <div class="stat"><strong>−40% MTTR</strong><span>SLOs, error budgets and 50+ incident runbooks</span></div>
+        <div class="stat"><strong>99.99%</strong><span>Uptime for 176 applications across cloud and on-prem</span></div>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="wrap">
+        <h2>Selected work</h2>
+        <p class="section-lede">Three problems I have solved in production. Client and employer
+          details are kept general on purpose.</p>
+
+        <div class="grid cases">
+          <article class="case">
+            <h3>A governed path to production for 10+ ML teams</h3>
+            <dl>
+              <dt>Problem</dt>
+              <dd>At a bank, every data science team shipped models its own way. Auditors needed
+                lineage for each production model, and every release had to pass SOX controls.</dd>
+              <dt>What I built</dt>
+              <dd>One shared release path with pipeline templates, evaluation gates, SOX approval
+                gates before every promotion, full lineage in MLflow and the model registry, and
+                drift alerts that trigger retraining. I ran a readiness assessment with each team so
+                they helped shape the standard before rollout.</dd>
+              <dt>Result</dt>
+              <dd>Release cycles fell from weeks to days, and auditors get lineage for every model in
+                production.</dd>
+            </dl>
+          </article>
+
+          <article class="case">
+            <h3>LLM serving at 45% lower cost per request</h3>
+            <dl>
+              <dt>Problem</dt>
+              <dd>Hosted LLM costs grew with traffic, while most requests were simple.</dd>
+              <dt>What I built</dt>
+              <dd>Open-weight models on vLLM in GPU node pools, with autoscaling and spot capacity for
+                batch jobs. A routing layer sends simple requests to a smaller hosted model. Latency,
+                error budgets and token spend are tracked per client with OpenTelemetry.</dd>
+              <dt>Result</dt>
+              <dd>Cost per request fell 45%. In earlier work, vLLM, KServe and Triton with canary
+                rollouts cut inference latency by 30%.</dd>
+            </dl>
+          </article>
+
+          <article class="case">
+            <h3>AI agents that can safely touch payments</h3>
+            <dl>
+              <dt>Problem</dt>
+              <dd>A payments client wanted AI agents to call its APIs, without giving a model free
+                rein over money movement.</dd>
+              <dt>What I built</dt>
+              <dd>MCP servers that expose client APIs as governed tools, with OAuth scopes, a
+                dedicated identity per tool, input validation and a per-call audit log. Agents get
+                tool allowlists, and a human approves before any payment action. Every prompt, model
+                and retrieval change is gated in CI on golden test sets. Guardrails cover PII
+                redaction and prompt-injection tests.</dd>
+              <dt>Result</dt>
+              <dd>The client's model risk reviewers signed off on the model documentation I wrote
+                before production rollout.</dd>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="open-source" class="alt">
+      <div class="wrap">
+        <h2>Open source</h2>
+        <div class="grid projects">
+          <a class="project" href="https://github.com/MuhFawad1/mlops-platform">
+            <h3>mlops-platform</h3>
+            <p>A production-shaped MLOps platform for a regulated use case. Continuous training, a
+              champion/challenger quality gate, human-approved promotion with an audit trail, and drift
+              monitoring that triggers retraining. One set of manifests deploys to EKS, AKS and GKE.</p>
+            <p class="tags">Python · Kubernetes · MLflow · FastAPI · GitHub Actions</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <h2>Experience</h2>
+
+        <div class="role">
+          <div class="role-head">
+            <h3>Senior Cloud &amp; AI Engineer · <span>Technology consultancy</span></h3>
+            <p class="when">07/2025 – present · Remote</p>
+          </div>
+          <ul>
+            <li>Lead cloud platform builds for banking and payments clients: Terraform landing zones under one security baseline.</li>
+            <li>Build AI agents and Python MCP servers that call client APIs as governed tools, with human approval before any payment action and an audit trail for every step.</li>
+            <li>Serve open-weight LLMs with vLLM on GPU Kubernetes and route simple requests to smaller models, cutting cost per request by 45%.</li>
+            <li>Gate every prompt, model and retrieval change in CI on golden test sets, and write the model documentation that client model risk reviewers sign off on.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <div class="role-head">
+            <h3>Senior DevOps / MLOps Engineer · <span>US bank</span></h3>
+            <p class="when">06/2022 – 07/2025 · Remote</p>
+          </div>
+          <ul>
+            <li>Technical lead for the MLOps group: built one governed path to production for 10+ data science teams, cutting release cycles from weeks to days.</li>
+            <li>Delivered a GenAI knowledge assistant (RAG) for 500+ banking operations staff, with offline evaluations for retrieval quality.</li>
+            <li>Served models and LLMs with vLLM, KServe and Triton on GPU Kubernetes with Istio canary rollouts, cutting inference latency by 30%.</li>
+            <li>Led platform engineering for 176 applications across cloud and on-premises at 99.99% uptime under SOX, GLBA, FFIEC, SOC 2 and PCI DSS.</li>
+            <li>Ran SRE and FinOps programs that cut MTTR by 40% and cloud spend by 35% (about $2M a year). Mentored 6 engineers.</li>
+            <li>Drove the bank-wide rollout of AI coding tools (GitHub Copilot, Cursor) with access controls, usage telemetry and security policies.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <div class="role-head">
+            <h3>DevOps Engineer III · <span>Software company</span></h3>
+            <p class="when">06/2020 – 06/2022 · Remote</p>
+          </div>
+          <ul>
+            <li>Migrated 50+ services from on-premises VMware to managed Kubernetes with zero customer-facing downtime.</li>
+            <li>Wired Kubeflow Pipelines into CI/CD for dataset registration, evaluation and approvals, cutting ML deployment time by 60%.</li>
+            <li>Built DevSecOps gates in every pipeline that blocked 95%+ of high-severity vulnerabilities before production.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <div class="role-head">
+            <h3>Cloud Engineer · <span>IT services company</span></h3>
+            <p class="when">02/2015 – 04/2018 · Remote</p>
+          </div>
+          <ul>
+            <li>Built cloud infrastructure and CI/CD from scratch for client workloads using infrastructure as code. Automation cut manual effort by 50%.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <div class="role-head">
+            <h3>Linux / DevOps Engineer · <span>IT services company</span></h3>
+            <p class="when">02/2013 – 01/2015 · Remote</p>
+          </div>
+          <ul>
+            <li>Ran production Linux for 100+ VMs on vSphere and Hyper-V, and built the hybrid networking (VPN, BGP, DNS) later reused for cloud migrations.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="alt">
+      <div class="wrap">
+        <h2>What I work with</h2>
+        <div class="grid skills">
+          <div><h3>ML &amp; LLM platforms</h3><p>Kubeflow · MLflow · vLLM · KServe · Triton · Ray · FastAPI</p></div>
+          <div><h3>GenAI &amp; AI agents</h3><p>RAG · MCP servers · LangChain · tool allowlists · human approval</p></div>
+          <div><h3>LLMOps</h3><p>Langfuse · LangSmith · LLM evals in CI · guardrails · prompt-injection testing</p></div>
+          <div><h3>Platform</h3><p>Kubernetes · Helm · Istio · Terraform · Argo CD · GitHub Actions · Harness</p></div>
+          <div><h3>Clouds</h3><p>GCP · AWS · Azure · on-premises and hybrid</p></div>
+          <div><h3>Observability &amp; SRE</h3><p>OpenTelemetry · Prometheus · Grafana · Dynatrace · Datadog</p></div>
+          <div><h3>Data</h3><p>Databricks · Spark · Kafka · dbt</p></div>
+          <div><h3>Security &amp; compliance</h3><p>OPA/Gatekeeper · SBOM · Trivy · SOX · GLBA · PCI DSS · SOC 2 · FFIEC</p></div>
+        </div>
+
+        <div class="grid two">
+          <div>
+            <h2 class="sub">Certifications</h2>
+            <ul class="plain">
+              <li>AWS Certified Solutions Architect – Professional</li>
+              <li>Google Cloud Professional Cloud Architect</li>
+              <li>Google Cloud Professional Cloud Network Engineer</li>
+              <li>CKA: Certified Kubernetes Administrator</li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="sub">Education</h2>
+            <ul class="plain">
+              <li>M.Sc. Computer Science, Long Island University, NYC (2020)</li>
+              <li>B.Sc. Computer Science, Edwardes College (2013)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap contact">
+        <h2>Contact</h2>
+        <p>The quickest way to reach me is a message on
+          <a href="https://www.linkedin.com/in/muhfawad1">LinkedIn</a>. My code is on
+          <a href="https://github.com/MuhFawad1">GitHub</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">© 2026 Muhammad Fawad</div>
+  </footer>
+</body>
+</html>
