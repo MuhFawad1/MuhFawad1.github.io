@@ -107,7 +107,8 @@
                 redaction and prompt-injection tests.</dd>
               <dt>Result</dt>
               <dd>The client's model risk reviewers signed off on the model documentation I wrote
-                before production rollout.</dd>
+                before production rollout. I open-sourced a similar testing approach as
+                <a href="https://github.com/MuhFawad1/agent-eval-harness">agent-eval-harness</a>.</dd>
             </dl>
           </article>
         </div>
@@ -124,6 +125,15 @@
               champion/challenger quality gate, human-approved promotion with an audit trail, and drift
               monitoring that triggers retraining. One set of manifests deploys to EKS, AKS and GKE.</p>
             <p class="tags">Python · Kubernetes · MLflow · FastAPI · GitHub Actions</p>
+          </a>
+          <a class="project" href="https://github.com/MuhFawad1/agent-eval-harness">
+            <h3>agent-eval-harness</h3>
+            <p>Regression tests for AI agents, run as a reusable GitHub Action. YAML scenarios assert
+              which tools an agent must and must not call, with approval-before-payment,
+              prompt-injection and card-data checks and LLM-as-judge rubrics. In CI the reference
+              agent passes 9/9 scenarios, and a deliberately unsafe agent is blocked on 7/9,
+              including all four critical safety checks.</p>
+            <p class="tags">Python · Claude (API, Bedrock, Vertex AI) · Azure OpenAI · GitHub Actions</p>
           </a>
         </div>
       </div>
