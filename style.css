@@ -133,7 +133,10 @@ h3 { font-size: 1.1rem; margin: 0 0 .5rem; }
 .certs dd { margin: .15rem 0 0; color: var(--muted); font-size: .95rem; }
 .nw { white-space: nowrap; }
 .cert-badges { display: flex; flex-wrap: wrap; gap: .6rem; margin: .25rem 0 .75rem; }
-.cert-badges img { width: 84px; height: 84px; object-fit: contain; }
+.cert-badges a { display: flex; flex-direction: column; align-items: center; width: 84px; text-decoration: none; }
+.cert-badges img { width: 72px; height: 72px; object-fit: contain; }
+.cert-badges span { margin-top: .3rem; font-size: .72rem; line-height: 1.2; color: var(--muted); text-align: center; }
+.cert-badges a:hover span { color: var(--teal); }
 .cert-note { margin: -.25rem 0 .5rem; color: var(--teal); font-weight: 600; font-size: .95rem; }
 
 .contact p { font-size: 1.1rem; color: var(--muted); max-width: 40rem; }
