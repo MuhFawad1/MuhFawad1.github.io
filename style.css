@@ -194,3 +194,24 @@ h3 { font-size: 1.1rem; margin: 0 0 .5rem; }
 @media (prefers-reduced-motion: reduce) {
   .map-links line.on, .map-node.hub.active .halo { animation: none; }
 }
+
+/* Experience timeline */
+.timeline { list-style: none; margin: 1rem 0 0; padding: 0; border-left: 2px solid var(--line); }
+.timeline li {
+  position: relative; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) 8.5rem;
+  gap: .25rem 1.25rem; align-items: baseline; padding: .85rem 0 .85rem 1.4rem;
+  border-bottom: 1px solid var(--line);
+}
+.timeline li:last-child { border-bottom: 0; }
+.timeline li::before {
+  content: ""; position: absolute; left: -7px; top: 1.2rem; width: 12px; height: 12px;
+  border-radius: 50%; background: var(--card); border: 2px solid var(--teal);
+}
+.timeline li:first-child::before { background: var(--teal); }
+.t-role { font-weight: 700; color: var(--ink); }
+.t-org { color: var(--teal); }
+.t-when { color: var(--muted); font-size: .9rem; white-space: nowrap; text-align: right; }
+.timeline-more { color: var(--muted); margin-top: 1.25rem; }
+@media (max-width: 640px) {
+  .timeline li { grid-template-columns: 1fr; }
+}
