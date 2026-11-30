@@ -201,8 +201,8 @@
             <p>A reference LLMOps pipeline on Databricks. A traced support agent (MLflow 3) with
               guardrails and citations, an MLflow GenAI evaluation gate on the exact model that gets
               registered, Unity Catalog aliases, AI Gateway serving and a daily monitor, deployed
-              with Asset Bundles. Its golden set is published as a Hugging Face dataset. Runs on Free
-              Edition; the first live run is still to come.</p>
+              with Asset Bundles. Verified end to end on Free Edition: the gate passed on Llama 3.3 70B
+              and tear-down left nothing behind. The golden set is published as a Hugging Face dataset.</p>
             <p class="tags">Databricks · MLflow 3 · Unity Catalog · Asset Bundles · Hugging Face · Python</p>
           </a>
           <a class="project" href="https://github.com/MuhFawad1/multicloud-rag">
@@ -213,6 +213,14 @@
               OpenTelemetry GenAI traces, with Terraform per cloud. Live runs on each cloud are still
               to come.</p>
             <p class="tags">Bedrock · Vertex AI · Databricks · Python · Terraform · OpenTelemetry</p>
+          </a>
+          <a class="project" href="https://github.com/MuhFawad1/mcp-platform-tools">
+            <h3>mcp-platform-tools</h3>
+            <p>A governed, read-only MCP server that platform teams can hand to AI agents: deployment
+              and Argo canary status, SLO error budgets and LLM spend per team, behind OAuth 2.1 scopes,
+              allowlists, rate limits and an audit log. CI runs it end to end against llm-gateway,
+              Prometheus and a kind cluster.</p>
+            <p class="tags">TypeScript · Node.js · MCP · OAuth 2.1 · Kubernetes · Prometheus</p>
           </a>
         </div>
       </div>
