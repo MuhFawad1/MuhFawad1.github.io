@@ -210,8 +210,10 @@ h3 { font-size: 1.1rem; margin: 0 0 .5rem; }
 .timeline li:first-child::before { background: var(--teal); }
 .t-role { font-weight: 700; color: var(--ink); }
 .t-org { color: var(--teal); }
-.t-when { color: var(--muted); font-size: .9rem; white-space: nowrap; text-align: right; }
+.t-when { color: var(--muted); font-size: .9rem; white-space: nowrap; text-align: right; grid-column: 3; }
+.timeline li:not(:has(.t-org)) .t-role { grid-column: 1 / 3; }
 .timeline-more { color: var(--muted); margin-top: 1.25rem; }
 @media (max-width: 640px) {
   .timeline li { grid-template-columns: 1fr; }
+  .timeline li > * { grid-column: auto !important; }
 }
